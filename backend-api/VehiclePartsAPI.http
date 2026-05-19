@@ -1,0 +1,6 @@
+@VehiclePartsAPI_HostAddress = http://localhost:5125
+
+GET {{VehiclePartsAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
